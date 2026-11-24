@@ -121,6 +121,11 @@ private:
     auto cloud_output = std::make_shared<pcl::PointCloud<pcl::PointXYZRGB>>();
     broadcast_cluster_position(cloud, cloud_output, cluster_indices, cloud_transformed.header);
 
+    // クラスタが空の場合はPCLのメッセージ変換を行わない
+    if (cloud_output->empty()) {
+      return;
+    }
+
     // クラスタリングした点群を配信する
     sensor_msgs::msg::PointCloud2 sensor_msg;
     cloud_output->header = cloud->header;

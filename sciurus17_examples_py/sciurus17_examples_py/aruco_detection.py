@@ -26,6 +26,7 @@ from tf2_ros import TransformBroadcaster
 
 
 class ImageSubscriber(Node):
+
     def __init__(self):
         super().__init__('aruco_detection')
         self.image_sub = message_filters.Subscriber(

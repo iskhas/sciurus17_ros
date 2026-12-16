@@ -13,6 +13,7 @@
 - gz_topic_name: "/head_camera/depth_image"
   gz_type_name: "gz.msgs.Image"
   ros_topic_name: "/head_camera/aligned_depth_to_color/image_raw"
+  frame_id: "head_camera_color_optical_frame"
   ros_type_name: "sensor_msgs/msg/Image"
   direction: GZ_TO_ROS
 
@@ -32,6 +33,7 @@
 - gz_topic_name: "/head_camera/camera_info"
   gz_type_name: "gz.msgs.CameraInfo"
   ros_topic_name: "/head_camera/aligned_depth_to_color/camera_info"
+  frame_id: "head_camera_color_optical_frame"
   ros_type_name: "sensor_msgs/msg/CameraInfo"
   direction: GZ_TO_ROS
 

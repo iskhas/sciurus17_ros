@@ -124,7 +124,6 @@ private:
     // クラスタリングした点群を配信する
     sensor_msgs::msg::PointCloud2 sensor_msg;
     cloud_output->header = cloud->header;
-    // 空のクラスタも含め、Jazzyと同じ点群レイアウトで配信する
     pcl::PCLPointCloud2 pcl_msg;
     pcl::toPCLPointCloud2(*cloud_output, pcl_msg);
     pcl_conversions::moveFromPCL(pcl_msg, sensor_msg);

@@ -127,7 +127,7 @@ def generate_launch_description():
         package='controller_manager',
         executable='ros2_control_node',
         output='screen',
-        parameters=[{'robot_description': loaded_description}, sciurus17_controllers],
+        parameters=[sciurus17_controllers],
     )
 
     spawn_joint_state_broadcaster = Node(

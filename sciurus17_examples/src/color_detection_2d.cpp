@@ -90,7 +90,7 @@ void ColorDetection2D::image_callback(const sensor_msgs::msg::Image::SharedPtr m
   if (contours.size()) {
     // 最も面積の大きい領域を取得
     std::vector<cv::Moments> object_moments;
-    int max_area_i = -1;
+    int max_area_i = 0;
     int i = 0;
     for (const auto & contour : contours) {
       object_moments.push_back(cv::moments(contour));
